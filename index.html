@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Modal project</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+ <section id="hidden" class="modal hidden">
+  <div class="flex">
+   <button class="btn-close" onclick="closePopup()">⨉</button>
+  </div>
+
+  <div class="img-container">
+   <img src="./Hasan/IMG-20251029-WA0085.jpg" alt="user" />
+  </div>
+
+  <div class="modal-content">
+   <h3>Stay in touch</h3>
+   <p class="para">
+    This is a dummy newsletter form so don't bother trying to test it. Not
+    that I expect you to, anyways.
+   </p>
+
+   <input type="email" id="email" placeholder="brendaneich@js.com" />
+   <button class="btn">Do Something</button>
+  </div>
+ </section>
+
+ <div class="overlay hidden"></div>
+ <button class="modal-btn" onclick="sec()">Open Modal</button>
+
+ <script src="aap.js"></script>
+</body>
+
+</html>
